@@ -1,0 +1,2 @@
+# iSensor
+PromptShield is a modular, efficiency-first security firewall for LLM applications designed to protect against prompt injections, jailbreaks, and sensitive data leaks without slowing down legitimate traffic. Built around a four-stage defense-in-depth pipeline—covering tiered ingress filtering, context/RAG sanitization and tool-call policy enforcement, batch and streaming egress inspection, and fail-closed error handling with structured JSON decision logs
